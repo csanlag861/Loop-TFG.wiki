@@ -12,7 +12,7 @@ Navegación oficial de la plataforma de encuentro y aprendizaje para la comunida
 ### 💻 Documentación Técnica
 * [📑 Documentación Técnica](documentacion-tecnica)
 * [🏗️ Arquitectura](https://github.com/csanlag861/Loop-TFG/wiki/3.-Arquitectura)
-* [📊 Modelo Entidad‑Relación](modelo-entidad-relacion)
+* [📊 Modelo Entidad‑Relación](https://github.com/csanlag861/Loop-TFG/wiki/4.-Modelo-Entidad%E2%80%90Relaci%C3%B3n)
 
 ---
 <sub>*Loop: Conectando Juniors y Seniors.*</sub>
