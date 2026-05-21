@@ -2,7 +2,7 @@
 
 <!-- Reemplaza la URL de abajo por la imagen de tu logo si la tienes subida a GitHub, o borra esta línea si aún no tienes logo -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tu-usuario/tu-repositorio/main/ruta-a-tu-logo.png" alt="Loop Logo" width="200px">
+  <img src="https://bmumcurtyjxqdrmnzptq.supabase.co/storage/v1/object/public/avatars/loop_img.png" alt="Loop Logo" width="200px">
 </p>
 
 > **Loop** es un espacio de encuentro diseñado para conectar a desarrolladores y profesionales del entorno IT. Un lugar donde compartir ideas, debatir experiencias y, sobre todo, **tender un puente para que los desarrolladores junior aprendan directamente de la experiencia de los seniors.**
