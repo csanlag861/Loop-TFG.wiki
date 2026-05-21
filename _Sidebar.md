@@ -6,7 +6,7 @@ Navegación oficial de la plataforma de encuentro y aprendizaje para la comunida
 
 ### 📌 General
 * [🏠 Home](home)
-* [🚀 Presentación del Proyecto](presentacion-del-proyecto)
+* [🚀 Presentación del Proyecto](https://github.com/csanlag861/Loop-TFG/wiki/1.-Presentaci%C3%B3n-del-Proyecto)
 * [✨ Funcionalidades](funcionalidades)
 
 ### 💻 Documentación Técnica
