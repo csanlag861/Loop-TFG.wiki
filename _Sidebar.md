@@ -5,14 +5,14 @@ Navegación oficial de la plataforma de encuentro y aprendizaje para la comunida
 ---
 
 ### 📌 General
-* [🏠 Home](Home)
-* [🚀 Presentación del Proyecto](Presentacion-del-Proyecto)
-* [✨ Funcionalidades](Funcionalidades)
+* [🏠 Home](home)
+* [🚀 Presentación del Proyecto](presentacion-del-proyecto)
+* [✨ Funcionalidades](funcionalidades)
 
 ### 💻 Documentación Técnica
-* [📑 Documentación Técnica](Documentacion-Tecnica)
-* [🏗️ Arquitectura](Arquitectura)
-* [📊 Modelo Entidad‑Relación](Modelo-Entidad-Relacion)
+* [📑 Documentación Técnica](documentacion-tecnica)
+* [🏗️ Arquitectura](arquitectura)
+* [📊 Modelo Entidad‑Relación](modelo-entidad-relacion)
 
 ---
 <sub>*Loop: Conectando Juniors y Seniors.*</sub>
