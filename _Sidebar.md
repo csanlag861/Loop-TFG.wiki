@@ -11,7 +11,7 @@ Navegación oficial de la plataforma de encuentro y aprendizaje para la comunida
 
 ### 💻 Documentación Técnica
 * [📑 Documentación Técnica](documentacion-tecnica)
-* [🏗️ Arquitectura](arquitectura)
+* [🏗️ Arquitectura](https://github.com/csanlag861/Loop-TFG/wiki/3.-Arquitectura)
 * [📊 Modelo Entidad‑Relación](modelo-entidad-relacion)
 
 ---
